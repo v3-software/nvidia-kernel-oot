@@ -1,7 +1,7 @@
 [submodule "nvdisplay"]
 	path = nvdisplay
-	url = https://github.com/OE4T/nv-kernel-display-driver.git
-	branch = patches-r36.4.4
+	url = https://github.com/v3-software/nv-kernel-display-driver
+	branch = pt/fix-linux-jammy-compile-error
 [submodule "hwpm"]
 	path = hwpm
 	url = https://github.com/OE4T/linux-hwpm.git
